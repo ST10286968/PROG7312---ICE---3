@@ -1,0 +1,14 @@
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\bin\Debug\net8.0\PROG7312_ICE_3.exe
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\bin\Debug\net8.0\PROG7312_ICE_3.deps.json
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\bin\Debug\net8.0\PROG7312_ICE_3.runtimeconfig.json
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\bin\Debug\net8.0\PROG7312_ICE_3.dll
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\bin\Debug\net8.0\PROG7312_ICE_3.pdb
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.AssemblyInfoInputs.cache
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.AssemblyInfo.cs
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.csproj.CoreCompileInputs.cache
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.dll
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\refint\PROG7312_ICE_3.dll
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.pdb
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\PROG7312_ICE_3.genruntimeconfig.cache
+C:\Users\ibrah\source\repos\PROG7312_ICE_3\PROG7312_ICE_3\obj\Debug\net8.0\ref\PROG7312_ICE_3.dll
